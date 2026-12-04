@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "test": "node --test tests/*.test.js",
+    "lint": "node scripts/lint.js",
     "build": "node scripts/build.js"
   }
 }
